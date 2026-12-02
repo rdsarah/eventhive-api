@@ -605,4 +605,4 @@ HTTP status codes:
 
 - GitHub Repository: https://github.com/rdsarah/eventhive-api
 - Live API: https://eventhive-api-au4u.onrender.com
-- Interview Video: YOUR_PUBLIC_INTERVIEW_VIDEO_URL
+- Interview Video: https://drive.google.com/file/d/12tnUKAMzUafgvNJQSYW71JdHXIuszXWT/view?usp=sharing

@@ -59,8 +59,8 @@ Each feature follows a layered architecture:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd B8A2
+git clone https://github.com/rdsarah/eventhive-api.git
+cd eventhive-api
 ```
 
 ### 2. Install dependencies
@@ -127,7 +127,7 @@ http://localhost:5000/api/v1
 Deployed:
 
 ```text
-YOUR_DEPLOYED_API_URL/api/v1
+https://eventhive-api-au4u.onrender.com/api/v1
 ```
 
 ### Authentication
@@ -603,6 +603,6 @@ HTTP status codes:
 
 ## Project Links
 
-- GitHub Repository: YOUR_GITHUB_REPOSITORY_URL
-- Live API: YOUR_DEPLOYED_API_URL
+- GitHub Repository: https://github.com/rdsarah/eventhive-api
+- Live API: https://eventhive-api-au4u.onrender.com
 - Interview Video: YOUR_PUBLIC_INTERVIEW_VIDEO_URL
